@@ -1,53 +1,93 @@
+/* =========================================
+   Suman.dev - Interactive Script
+   ========================================= */
+
 document.addEventListener('DOMContentLoaded', () => {
-    // Smooth scrolling for navigation links
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener('click', function (e) {
-            e.preventDefault();
-            document.querySelector(this.getAttribute('href')).scrollIntoView({
-                behavior: 'smooth'
-            });
+
+    /* 1. Navbar Scroll Effect */
+    const navbar = document.querySelector('.navbar');
+
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+            navbar.classList.add('scrolled');
+        } else {
+            navbar.classList.remove('scrolled');
+        }
+    });
+
+    /* 2. Mobile Menu Toggle */
+    const menuBtn = document.querySelector('.mobile-menu-btn');
+    const navLinks = document.querySelector('.nav-links');
+
+    menuBtn.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+        const icon = menuBtn.querySelector('i');
+        if (navLinks.classList.contains('active')) {
+            icon.classList.remove('fa-bars');
+            icon.classList.add('fa-times');
+        } else {
+            icon.classList.remove('fa-times');
+            icon.classList.add('fa-bars');
+        }
+    });
+
+    // Close mobile menu when a link is clicked
+    document.querySelectorAll('.nav-links li a').forEach(link => {
+        link.addEventListener('click', () => {
+            navLinks.classList.remove('active');
+            const icon = menuBtn.querySelector('i');
+            icon.classList.remove('fa-times');
+            icon.classList.add('fa-bars');
         });
     });
 
-    // Reveal animations on scroll
+    /* 3. Intersection Observer for Scroll Animations */
+
+    // Select all elements with our observe classes
+    const observerElements = document.querySelectorAll('.observe-fade-up, .observe-slide-left, .observe-slide-right');
+
     const observerOptions = {
-        threshold: 0.1
+        root: null, // viewport
+        rootMargin: '0px 0px -100px 0px', // trigger slightly before bottom
+        threshold: 0.1 // 10% of element visible
     };
 
-    const observer = new IntersectionObserver((entries) => {
+    const sectionObserver = new IntersectionObserver((entries, observer) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
-                entry.target.classList.add('fade-in');
+                // Add the visible class to trigger CSS transition
+                entry.target.classList.add('visible');
+                // Optional: Stop observing once animated to keep it visible
                 observer.unobserve(entry.target);
             }
         });
     }, observerOptions);
 
-    document.querySelectorAll('.section').forEach(section => {
-        observer.observe(section);
+    observerElements.forEach(el => {
+        sectionObserver.observe(el);
     });
 
-    // Typing Effect
-    const texts = ['Python Developer', 'Django Developer', 'Backend Engineer', 'Web Developer'];
-    let count = 0;
-    let index = 0;
-    let currentText = '';
-    let letter = '';
+    /* 4. Smooth Scrolling for Anchor Links */
+    // Note: CSS html { scroll-behavior: smooth } handles most,
+    // this is a fallback / precise control if header height changes.
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            const targetId = this.getAttribute('href');
+            if (targetId === '#') return;
 
-    (function type() {
-        if (count === texts.length) {
-            count = 0;
-        }
-        currentText = texts[count];
-        letter = currentText.slice(0, ++index);
+            e.preventDefault();
+            const targetElement = document.querySelector(targetId);
 
-        document.querySelector('.typing-text').textContent = letter;
-        if (letter.length === currentText.length) {
-            count++;
-            index = 0;
-            setTimeout(type, 2000); // Wait before next word
-        } else {
-            setTimeout(type, 100);
-        }
-    })();
+            if (targetElement) {
+                const navbarHeight = document.querySelector('.navbar').offsetHeight;
+                const targetPosition = targetElement.getBoundingClientRect().top + window.scrollY - navbarHeight;
+
+                window.scrollTo({
+                    top: targetPosition,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+
 });

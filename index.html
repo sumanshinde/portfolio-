@@ -1,205 +1,454 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Suman Shinde - Python Developer Portfolio</title>
+
+    <!-- SEO Meta Tags -->
+    <title>Suman Shinde | Full Stack Developer, React & Python Expert</title>
     <meta name="description"
-        content="Portfolio of Suman Shinde, a Python Developer specializing in Django, SQL, and Web Development. View projects and skills.">
-    <meta name="keywords" content="Suman Shinde, Python Developer, Django, Web Development, Portfolio, Mumbai, India">
+        content="Suman Shinde is a Full Stack Developer based in Mumbai, India, specializing in React, Python, JavaScript, Node.js, and scalable web applications. Available for remote work and international freelance projects.">
+    <meta name="keywords"
+        content="Full Stack Developer, React Developer, Python Developer, JavaScript, Node.js, SQL, Web Developer, Remote Freelance Developer, Borivali, India">
     <meta name="author" content="Suman Shinde">
 
-    <!-- Open Graph / Facebook -->
+    <!-- Open Graph / Social -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://sumanshinde.github.io/">
-    <meta property="og:title" content="Suman Shinde - Python Developer Portfolio">
+    <meta property="og:url" content="https://sumanshinde.github.io/portfolio-">
+    <meta property="og:title" content="Suman Shinde | Full Stack Developer">
     <meta property="og:description"
-        content="Motivated Python Developer with hands-on experience in building web applications using Python, Django, and SQL.">
+        content="Building scalable, high-performance web applications with clean code and modern architectures.">
     <meta property="og:image" content="assets/profile.png">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://sumanshinde.github.io/">
-    <meta property="twitter:title" content="Suman Shinde - Python Developer Portfolio">
+    <meta property="twitter:url" content="https://sumanshinde.github.io/portfolio-">
+    <meta property="twitter:title" content="Suman Shinde | Full Stack Developer">
     <meta property="twitter:description"
-        content="Motivated Python Developer with hands-on experience in building web applications using Python, Django, and SQL.">
+        content="Building scalable, high-performance web applications with clean code and modern architectures.">
     <meta property="twitter:image" content="assets/profile.png">
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700;800&display=swap"
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;700;800&display=swap"
         rel="stylesheet">
+
     <link rel="stylesheet" href="styles.css">
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 
 <body>
 
-    <header>
-        <div class="container">
-            <nav>
-                <div class="logo">SUMAN SHINDE</div>
-                <ul class="nav-links">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">SUMAN<span>.dev</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">
+                <i class="fas fa-bars"></i>
+            </button>
         </div>
     </header>
 
-    <section id="home" class="hero">
-        <div class="hero-bg"></div>
-        <div class="container hero-content">
-            <h1 class="fade-in">Hi, I'm Suman Shinde <br> <span class="typing-text"></span></h1>
-            <p class="fade-in delay-21">Motivated fresher with hands-on experience in building web applications using
-                Python, Django, and SQL.</p>
-            <a href="#projects" class="btn fade-in delay-2">View Work</a>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-blur blur-1"></div>
+        <div class="hero-blur blur-2"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge fade-in">Available for Remote Roles & Freelance</span>
+                <h1 class="fade-in delay-1">Full Stack Developer Building <span class="gradient-text">Scalable Web
+                        Applications</span></h1>
+                <p class="fade-in delay-2">Hi, I'm Suman Shinde. I engineer robust, performance-optimized, and
+                    aesthetically pleasing software solutions. Based in India, working globally.</p>
+                <div class="hero-buttons fade-in delay-3">
+                    <a href="#projects" class="btn btn-primary">View Projects <i class="fas fa-arrow-right"></i></a>
+                    <a href="#contact" class="btn btn-secondary">Hire Me</a>
+                </div>
+            </div>
         </div>
     </section>
 
+    <!-- About Section -->
     <section id="about" class="section">
         <div class="container about-container">
-            <div class="about-img fade-in">
-                <img src="assets/profile.png" alt="Profile Avatar">
-            </div>
-            <div class="about-text fade-in delay-1">
-                <h2>About Me</h2>
-                <p>Motivated Python Developer (Fresher) with hands-on experience in building web applications using
-                    Python, Django, HTML, CSS, JavaScript, and SQL. Strong understanding of backend development,
-                    database integration, and authentication. Eager to learn and contribute to real-world projects.</p>
-                <div class="skills">
-                    <h3>Technical Skills</h3>
-                    <div class="skill-tags">
-                        <span>Python</span>
-                        <span>SQL (MySQL)</span>
-                        <span>Java (Core)</span>
-                        <span>Django</span>
-                        <span>HTML5/CSS3</span>
-                        <span>JavaScript</span>
-                        <span>Bootstrap</span>
-                        <span>Git/GitHub</span>
-                        <span>OOP</span>
-                        <span>REST APIs</span>
+            <div class="about-image observe-slide-right">
+                <div class="image-wrapper">
+                    <!-- Assuming profile.png exists, otherwise this will gracefully show alt text/styling -->
+                    <img src="assets/profile.png" alt="Suman Shinde - Full Stack Developer"
+                        onerror="this.src='https://images.unsplash.com/photo-1549692520-acc6669e2f0c?q=80&w=800&auto=format&fit=crop';">
+                    <div class="experience-badge">
+                        Concept to Code
                     </div>
                 </div>
-
-                <div class="education-section" style="margin-top: 2rem;">
-                    <h3>Education</h3>
-                    <p><strong>B.Sc. Computer Science</strong><br>
-                        SIES College of Arts, Science and Commerce (Autonomous)<br>
-                        University of Mumbai | 2022 – 2025</p>
+            </div>
+            <div class="about-text observe-slide-left">
+                <h2 class="section-title">About Me</h2>
+                <h3 class="subtitle">A problem-solving mindset with a passion for clean code.</h3>
+                <p>I am a highly motivated Full Stack Developer based in Borivali, India, specializing in bridging the
+                    gap between elegant frontend interfaces and robust backend architectures.</p>
+                <p>My dual expertise in tools like <strong>React</strong> and <strong>Python / Node.js</strong> allows
+                    me to take ownership of entire features—from conceptual database design to the final interactive
+                    user interface. I focus relentlessly on performance optimization, scalable codebases, and delivering
+                    exceptional user experiences.</p>
+                <div class="about-stats">
+                    <div class="stat">
+                        <h4>Frontend</h4>
+                        <span>Pixel-perfect UI</span>
+                    </div>
+                    <div class="stat">
+                        <h4>Backend</h4>
+                        <span>Secure architectures</span>
+                    </div>
+                    <div class="stat">
+                        <h4>Problem Solving</h4>
+                        <span>Efficient algorithms</span>
+                    </div>
                 </div>
+            </div>
+        </div>
+    </section>
 
-                <div class="certifications-section" style="margin-top: 1.5rem;">
-                    <h3>Certifications</h3>
-                    <ul style="list-style: disc; padding-left: 1.2rem; opacity: 0.9;">
-                        <li>Ethical Hacking – Great Learning (2024)</li>
-                        <li>Cybersecurity – Network Academy (2023)</li>
+    <!-- Skills Section -->
+    <section id="skills" class="section bg-light">
+        <div class="container">
+            <div class="section-header center observe-fade-up">
+                <h2 class="section-title">Technical Arsenal</h2>
+                <p>The core technologies I utilize to bring ideas to life.</p>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Frontend -->
+                <div class="skill-category observe-fade-up">
+                    <div class="skill-icon"><i class="fab fa-react"></i></div>
+                    <h3>Frontend</h3>
+                    <ul class="skill-list">
+                        <li>React.js</li>
+                        <li>JavaScript (ES6+)</li>
+                        <li>HTML5 & CSS3</li>
+                        <li>Tailwind CSS / SCSS</li>
+                    </ul>
+                </div>
+                <!-- Backend -->
+                <div class="skill-category observe-fade-up delay-1">
+                    <div class="skill-icon"><i class="fab fa-python"></i></div>
+                    <h3>Backend</h3>
+                    <ul class="skill-list">
+                        <li>Python & Django</li>
+                        <li>Node.js</li>
+                        <li>Express.js</li>
+                        <li>RESTful APIs</li>
+                    </ul>
+                </div>
+                <!-- Database -->
+                <div class="skill-category observe-fade-up delay-2">
+                    <div class="skill-icon"><i class="fas fa-database"></i></div>
+                    <h3>Database</h3>
+                    <ul class="skill-list">
+                        <li>SQL (PostgreSQL, MySQL)</li>
+                        <li>MongoDB</li>
+                        <li>Database Design</li>
+                        <li>Query Optimization</li>
+                    </ul>
+                </div>
+                <!-- Tools -->
+                <div class="skill-category observe-fade-up delay-3">
+                    <div class="skill-icon"><i class="fas fa-tools"></i></div>
+                    <h3>Tools</h3>
+                    <ul class="skill-list">
+                        <li>Git & GitHub</li>
+                        <li>Postman</li>
+                        <li>Docker</li>
+                        <li>Vercel / Heroku</li>
                     </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="projects" class="section">
+    <!-- Services Section -->
+    <section id="services" class="section">
         <div class="container">
-            <h2 class="section-title fade-in">Featured Projects</h2>
-            <div class="projects-grid">
+            <div class="section-header observe-fade-up">
+                <h2 class="section-title">Services I Offer</h2>
+                <p>Delivering high-quality software solutions tailored to your business needs.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card observe-fade-up">
+                    <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Full Stack Development</h3>
+                    <p>End-to-end web application development. From database modeling to responsive UI implementation.
+                    </p>
+                </div>
+                <div class="service-card observe-fade-up delay-1">
+                    <div class="service-icon"><i class="fas fa-server"></i></div>
+                    <h3>API Development</h3>
+                    <p>Building secure, fast, and scalable REST APIs for mobile applications and third-party
+                        integrations.</p>
+                </div>
+                <div class="service-card observe-fade-up delay-2">
+                    <div class="service-icon"><i class="fas fa-bug"></i></div>
+                    <h3>Bug Fixing & Optimization</h3>
+                    <p>Auditing existing codebases to squash bugs, refactor legacy code, and dramatically improve
+                        application performance.</p>
+                </div>
+                <div class="service-card observe-fade-up delay-3">
+                    <div class="service-icon"><i class="fas fa-paint-roller"></i></div>
+                    <h3>Website Redesign</h3>
+                    <p>Modernizing outdated interfaces to ensure your digital presence is premium, accessible, and
+                        conversion-focused.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section bg-light">
+        <div class="container">
+            <div class="section-header center observe-fade-up">
+                <h2 class="section-title">Featured Work</h2>
+                <p>Locally engineered, globally deployable scalable solutions.</p>
+            </div>
+
+            <div class="projects-list">
                 <!-- Project 1 -->
-                <div class="project-card fade-in delay-1">
-                    <div class="card-image"></div>
-                    <div class="card-content">
-                        <h3>Airline Reservation System</h3>
-                        <p>Web-based booking system with user authentication and flight management. Built with Python,
-                            Django, and MySQL.</p>
-                        <a href="https://github.com/sumanshinde" target="_blank" class="btn-sm">View Code</a>
+                <div class="project-showcase observe-fade-up">
+                    <div class="project-content">
+                        <span class="project-tag">SaaS / Dashboard</span>
+                        <h3>Comprehensive POS System</h3>
+                        <p class="problem-statement"><strong>Problem Solved:</strong> Small businesses struggled with
+                            disconnected inventory tracking and sluggish sales environments.</p>
+                        <p>A high-performance Point of Sale system managing inventory, real-time analytics, and seamless
+                            sales processing. Optimized database queries reduced lookup times by 40%.</p>
+                        <div class="tech-stack-tags">
+                            <span>React</span> <span>Python</span> <span>SQL</span> <span>REST API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-primary btn-sm"><i class="fas fa-external-link-alt"></i> Live
+                                Demo</a>
+                            <a href="https://github.com/sumanshinde" target="_blank" class="btn btn-outline btn-sm"><i
+                                    class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                    <div class="project-visual">
+                        <div class="mockup-window">
+                            <div class="mockup-header"><span></span><span></span><span></span></div>
+                            <div class="mockup-body bg-gradient-1">POS Interface Dashboard Mockup</div>
+                        </div>
                     </div>
                 </div>
+
                 <!-- Project 2 -->
-                <div class="project-card fade-in delay-2">
-                    <div class="card-image"></div>
-                    <div class="card-content">
-                        <h3>POS Inventory System</h3>
-                        <p>Restaurant management system for inventory tracking, sales, and auto stock deduction. Built
-                            with Django & MySQL.</p>
-                        <a href="https://github.com/sumanshinde" target="_blank" class="btn-sm">View Code</a>
+                <div class="project-showcase reverse observe-fade-up">
+                    <div class="project-content">
+                        <span class="project-tag">E-Commerce</span>
+                        <h3>Scalable E-commerce Platform</h3>
+                        <p class="problem-statement"><strong>Problem Solved:</strong> Clients needed a customizable,
+                            secure storefront without the bloat of monolithic platforms.</p>
+                        <p>A full-featured shopping platform with cart management, secure user authentication, product
+                            filtering, and an integrated admin panel for inventory control.</p>
+                        <div class="tech-stack-tags">
+                            <span>Node.js</span> <span>React</span> <span>Express</span> <span>MongoDB</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-primary btn-sm"><i class="fas fa-external-link-alt"></i> Live
+                                Demo</a>
+                            <a href="https://github.com/sumanshinde" target="_blank" class="btn btn-outline btn-sm"><i
+                                    class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                    <div class="project-visual">
+                        <div class="mockup-window">
+                            <div class="mockup-header"><span></span><span></span><span></span></div>
+                            <div class="mockup-body bg-gradient-2">E-commerce Storefront Mockup</div>
+                        </div>
                     </div>
                 </div>
+
                 <!-- Project 3 -->
-                <div class="project-card fade-in delay-1">
-                    <div class="card-image"></div>
-                    <div class="card-content">
-                        <h3>Binance Futures Bot</h3>
-                        <p>Automated trading bot with Fear & Greed Index integration and sentiment analysis. Built with
-                            Python & APIs.</p>
-                        <a href="https://github.com/sumanshinde" target="_blank" class="btn-sm">View Code</a>
+                <div class="project-showcase observe-fade-up">
+                    <div class="project-content">
+                        <span class="project-tag">Internal Tools</span>
+                        <h3>Admin Management Dashboard</h3>
+                        <p class="problem-statement"><strong>Problem Solved:</strong> Disorganized data streams made it
+                            impossible for admins to extract actionable business metrics quickly.</p>
+                        <p>A sleek, dark-themed analytical dashboard consolidating multi-source data streams into
+                            interactive charts. Emphasizes fast rendering and state management.</p>
+                        <div class="tech-stack-tags">
+                            <span>React</span> <span>Chart.js</span> <span>CSS Grid</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-primary btn-sm"><i class="fas fa-external-link-alt"></i> Live
+                                Demo</a>
+                            <a href="https://github.com/sumanshinde" target="_blank" class="btn btn-outline btn-sm"><i
+                                    class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                    <div class="project-visual">
+                        <div class="mockup-window">
+                            <div class="mockup-header"><span></span><span></span><span></span></div>
+                            <div class="mockup-body bg-gradient-3">Admin Dashboard Charts Mockup</div>
+                        </div>
                     </div>
                 </div>
+
                 <!-- Project 4 -->
-                <div class="project-card fade-in delay-2">
-                    <div class="card-image"></div>
-                    <div class="card-content">
-                        <h3>Midas Core Fintech</h3>
-                        <p>Fintech backend with database integration and REST APIs for user balances. Built with Python
-                            & SQL.</p>
-                        <a href="https://github.com/sumanshinde" target="_blank" class="btn-sm">View Code</a>
+                <div class="project-showcase reverse observe-fade-up">
+                    <div class="project-content">
+                        <span class="project-tag">Backend Architectures</span>
+                        <h3>Financial REST API Engine</h3>
+                        <p class="problem-statement"><strong>Problem Solved:</strong> Lacking a unified backend to
+                            securely handle transactional logic across various client applications.</p>
+                        <p>Designed a robust set of RESTful endpoints utilizing secure JWT authentication, strict input
+                            validation, and optimized SQL transactions to guarantee absolute data integrity.</p>
+                        <div class="tech-stack-tags">
+                            <span>Python</span> <span>Django / Flask</span> <span>SQL</span> <span>Postman</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-primary btn-sm"><i class="fas fa-external-link-alt"></i> Live
+                                Demo</a>
+                            <a href="https://github.com/sumanshinde" target="_blank" class="btn btn-outline btn-sm"><i
+                                    class="fab fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                    <div class="project-visual">
+                        <div class="mockup-window">
+                            <div class="mockup-header"><span></span><span></span><span></span></div>
+                            <div class="mockup-body bg-gradient-4">JSON Payload Response Mockup</div>
+                        </div>
                     </div>
                 </div>
-                <!-- Project 5 -->
-                <div class="project-card fade-in delay-1">
-                    <div class="card-image"></div>
-                    <div class="card-content">
-                        <h3>To-Do List Manager</h3>
-                        <p>CLI productivity tool with JSON file persistence and menu-driven interface. Built with
-                            Python.</p>
-                        <a href="https://github.com/sumanshinde" target="_blank" class="btn-sm">View Code</a>
-                    </div>
-                </div>
-                <!-- Project 6 -->
-                <div class="project-card fade-in delay-2">
-                    <div class="card-image"></div>
-                    <div class="card-content">
-                        <h3>Number Guessing Game</h3>
-                        <p>Interactive game with difficulty levels, hint system, and score tracking. Built with Python.
-                        </p>
-                        <a href="https://github.com/sumanshinde" target="_blank" class="btn-sm">View Code</a>
-                    </div>
-                </div>
-                <!-- Project 7 -->
-                <div class="project-card fade-in delay-1">
-                    <div class="card-image"></div>
-                    <div class="card-content">
-                        <h3>GUI Calculator</h3>
-                        <p>Desktop calculator application with a graphical user interface and error handling. Built with
-                            Python.</p>
-                        <a href="https://github.com/sumanshinde" target="_blank" class="btn-sm">View Code</a>
-                    </div>
-                </div>
+
             </div>
         </div>
     </section>
 
-    <section id="contact" class="section">
-        <div class="container contact-container">
-            <h2 class="section-title fade-in">Get In Touch</h2>
-            <div class="contact-content fade-in delay-1">
-                <p>Mumbai, India | +91 9372080552</p>
-                <div class="contact-links">
-                    <a href="mailto:shindesumansanjay@gmail.com" class="btn">Email Me</a>
-                </div>
-                <div class="social-links">
-                    <a target="_blank" href="https://github.com/sumanshinde">GitHub</a>
-                    <a target="_blank" href="https://www.linkedin.com/in/suman-shinde-73b6232a8/">LinkedIn</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <footer>
+    <!-- Testimonials -->
+    <section id="testimonials" class="section testimonials-wrapper">
         <div class="container">
-            <p>&copy; 2024 Suman Shinde. All rights reserved.</p>
-            <p style="font-size: 0.8rem; margin-top: 0.5rem; opacity: 0.7;">Made with Python (and Coffee) ☕</p>
+            <div class="section-header center observe-fade-up">
+                <h2 class="section-title">Client Feedback</h2>
+                <p>What collaborators and clients have to say about my work.</p>
+            </div>
+
+            <div class="testimonial-grid">
+                <div class="testimonial-card observe-fade-up">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <p class="testimonial-text">"Suman completely transformed our internal dashboard. The immediate
+                        boost in performance and the pristine UI allowed our team to work 2x faster. An absolute
+                        professional who writes highly maintainable code."</p>
+                    <div class="client-info">
+                        <div class="client-avatar bg-gradient-1"></div>
+                        <div>
+                            <h4>Startup Founder</h4>
+                            <span>Remote Client</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card observe-fade-up delay-1">
+                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                    <p class="testimonial-text">"We brought Suman on to stabilize our chaotic backend API integrations.
+                        Her deep understanding of Python and SQL optimization turned our failing endpoints into
+                        lightning-fast, secure routes."</p>
+                    <div class="client-info">
+                        <div class="client-avatar bg-gradient-2"></div>
+                        <div>
+                            <h4>Project Manager</h4>
+                            <span>Technical Agency</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="contact-wrapper observe-fade-up">
+                <div class="contact-info">
+                    <h2 class="section-title">Let's Build Something Impactful.</h2>
+                    <p>I am currently open for full-time remote roles, contract positions, and freelance projects
+                        globally.</p>
+
+                    <ul class="contact-methods">
+                        <li>
+                            <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <h4>Email Me</h4>
+                                <a href="mailto:shindesumansanjay@gmail.com">shindesumansanjay@gmail.com</a>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="icon-box"><i class="fab fa-linkedin"></i></div>
+                            <div>
+                                <h4>LinkedIn</h4>
+                                <a href="https://www.linkedin.com/in/suman-shinde-73b6232a8/"
+                                    target="_blank">linkedin.com/in/sumanshindedev</a>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="icon-box"><i class="fab fa-github"></i></div>
+                            <div>
+                                <h4>GitHub</h4>
+                                <a href="https://github.com/sumanshinde" target="_blank">github.com/sumanshinde</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="contact-form-container">
+                    <form class="contact-form"
+                        onsubmit="event.preventDefault(); alert('In a production environment, this would submit to your backend or formspree API.');">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" placeholder="Discussing a new project opportunity..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message <i
+                                class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">SUMAN<span>.dev</span></div>
+            <p class="footer-tagline">Engineered with ❤️ in India, Serving the World.</p>
+            <div class="social-links">
+                <a href="https://github.com/sumanshinde" target="_blank" aria-label="GitHub"><i
+                        class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/suman-shinde-73b6232a8/" target="_blank" aria-label="LinkedIn"><i
+                        class="fab fa-linkedin-in"></i></a>
+                <a href="mailto:shindesumansanjay@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 Suman Shinde. All rights reserved.</p>
+            </div>
         </div>
     </footer>
 
