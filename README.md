@@ -1,21 +1,17 @@
-# Suman Shinde – Full Stack Developer
+# Suman Shinde - Full Stack Developer
 
-I build scalable, responsive and performance-optimized web applications.
+Modern portfolio for Suman Shinde, focused on full-stack web development, dashboards, APIs, and responsive user interfaces.
 
 ## Live Portfolio
-👉 [https://sumanshinde.github.io/portfolio-](https://sumanshinde.github.io/portfolio-)
+
+[https://portfolio-mzsi.onrender.com/](https://portfolio-mzsi.onrender.com/)
 
 ## Tech Stack
-**Frontend:** HTML, CSS, JavaScript, React  
-**Backend:** Node.js  
-**Database:** SQL
 
-## Projects
-✔ Business Website  
-✔ React Dashboard  
-✔ Full Stack Application
+**Frontend:** HTML, CSS, JavaScript, React
+**Backend:** Python, Node.js, Express
+**Database:** SQL, MongoDB
 
 ## Available For
-Freelance projects | Remote work | Contract roles
 
-Let's build something impactful.
+Freelance projects, remote roles, and contract work.
